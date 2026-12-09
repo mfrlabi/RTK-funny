@@ -222,7 +222,11 @@ ros2 service list | grep -i save_map
 
 ros2 service call /funny_lidar_slam/save_map funny_lidar_slam/srv/SaveMap  "{map_path: '', split_map: false}"
 
+```
 
+or
+
+```bash
 
 wheeltec@wheeltec:~/funny_rtk_slam_ws$ ros2 service call /funny_lidar_slam/save_map funny_lidar_slam/srv/SaveMap  "{map_path: '', split_map: false, map_voxel_size: 0.1}"
 
