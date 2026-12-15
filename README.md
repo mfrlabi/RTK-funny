@@ -34,6 +34,13 @@ Rule of thumb: **mapping is online, RTK optimization is offline, localization is
 
 ## 1. Network: fix the addresses once
 
+delete automatic hotspot connection 
+
+```bash
+sudo nmcli connection delete Wi-Fi\ connection\ 1
+```
+
+
 The MID-360 is a static device. In this setup it sends to `192.168.168.135`, and it does so **even when no driver is running** — that is how you identify it.
 
 ```bash
