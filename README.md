@@ -253,15 +253,14 @@ wheeltec@wheeltec:~/funny_rtk_slam_ws$ ros2 service call /funny_lidar_slam/save_
 
 # Record all required topics for RTK mapping
 
-    ros2 bag record --storage mcap --max-bag-size 3000000000 \
+    ros2 bag record --storage \
     --output rtk_bag2_$(date +%Y%m%d_%H%M%S) \
     /livox/lidar \
     /livox/imu \
     /gnss/fix \
     /gnss/heading \
     /gnss/velocity \
-    /tf \
-    /tf_static
+    /tf 
 
 ## 7. Stop mapping, then verify the artifact contract
 
