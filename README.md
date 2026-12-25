@@ -259,8 +259,7 @@ wheeltec@wheeltec:~/funny_rtk_slam_ws$ ros2 service call /funny_lidar_slam/save_
     /livox/imu \
     /gnss/fix \
     /gnss/heading \
-    /gnss/velocity \
-    /tf 
+    /gnss/velocity 
 
 ## 7. Stop mapping, then verify the artifact contract
 
